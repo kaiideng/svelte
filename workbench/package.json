@@ -1,0 +1,18 @@
+{
+  "name": "svelte-state-workbench",
+  "version": "1.0.0",
+  "description": "Svelte 组件状态共享工作台",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "svelte": "^5.0.0"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^4.0.0",
+    "vite": "^5.0.0"
+  }
+}
